@@ -17,6 +17,7 @@ check:
   script:
     - npm ci --cache .npm --prefer-offline
     - npm run lint
+    - npx next typegen
     - npx tsc --noEmit
 
 build:
