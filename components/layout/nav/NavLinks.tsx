@@ -3,9 +3,9 @@ import { localeHref, type Locale } from "@/i18n/config";
 export type NavLabels = Record<"projects" | "about" | "howIWork" | "technologies" | "contact", string>;
 
 const links: { href: string; key: keyof NavLabels; accent?: boolean }[] = [
+    { href: "#projects", key: "projects" },
     { href: "#about", key: "about" },
     { href: "#how-i-work", key: "howIWork" },
-    { href: "#projects", key: "projects" },
     { href: "#technologies", key: "technologies" },
     { href: "#contact", key: "contact", accent: true },
 ];

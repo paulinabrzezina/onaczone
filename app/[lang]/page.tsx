@@ -17,9 +17,9 @@ export default async function Home({params}: PageProps<"/[lang]">) {
         <main id="main" tabIndex={-1} className="focus:outline-none">
             <Banner lang={lang}/>
             <Numbers lang={lang}/>
+            <Projects lang={lang}/>
             <About lang={lang}/>
             <HowIWork lang={lang}/>
-            <Projects lang={lang}/>
             <Technologies lang={lang}/>
             <Contact lang={lang}/>
         </main>
