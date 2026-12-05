@@ -18,13 +18,13 @@
     "contact": "contact"
   },
   "banner": {
-    "title": "Front-end that is fast, accessible and production-ready.",
-    "subtitle": "subtitle",
+    "title": "Front-end that is fast, accessible and production-ready",
+    "subtitle": "Front-end Developer from Gliwice, Poland. Building websites and web apps since 2012, now with React and Next.js",
     "buttonLeft": "see projects",
     "buttonRight": "get cv",
     "copyEmail": "copy e-mail",
     "copiedLabel": "copied",
-    "pill": "opened for offers"
+    "pill": "open to offers"
   },
   "numbers": {
     "label": "In numbers",

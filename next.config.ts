@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  experimental: {
+    globalNotFound: true,
+  },
   images: {
     formats: ["image/webp"],
   },

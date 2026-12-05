@@ -5,7 +5,7 @@ export function proxy(request: NextRequest) {
     const url = request.nextUrl.clone();
 
     if (pathname === "/en" || pathname.startsWith("/en/")) {
-        if (request.headers.get("x-locale") === "en") return NextResponse.next();
+        if (request.headers.get("x-locale") === "en" || pathname.startsWith("/en/opengraph-image")) return NextResponse.next();
         url.pathname = pathname.replace(/^\/en/, "") || "/";
         return NextResponse.redirect(url, 308);
     }

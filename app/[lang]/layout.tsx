@@ -1,24 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Roboto_Mono } from "next/font/google";
-import "../styles/_globals.css";
-import Nav from "@/components/layout/nav/Nav";
 import { notFound } from "next/navigation";
 import { hasLocale, localeHref } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
-import Footer from "@/components/layout/Footer";
-import SmoothScroll from "@/components/layout/SmoothScroll";
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin", "latin-ext"],
-  fallback: ["system-ui", "sans-serif"],
-});
-
-const robotoMono = Roboto_Mono({
-  variable: "--font-roboto-mono",
-  subsets: ["latin", "latin-ext"],
-  fallback: ["ui-monospace", "monospace"],
-});
+import Document from "@/components/layout/Document";
 
 export const viewport: Viewport = {
   themeColor: "#22252D",
@@ -55,17 +39,5 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
 
-  return (
-    <html
-      lang={lang}
-      className={`${inter.variable} ${robotoMono.variable} h-full scroll-pt-16 qhd:scroll-pt-20 antialiased`}
-    >
-      <body className="min-h-full flex flex-col overflow-x-clip">
-      <Nav lang={lang}/>
-      {children}
-      <Footer lang={lang} />
-      <SmoothScroll />
-      </body>
-    </html>
-  );
+  return <Document lang={lang}>{children}</Document>;
 }
