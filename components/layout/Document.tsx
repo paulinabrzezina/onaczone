@@ -5,6 +5,7 @@ import type { Locale } from "@/i18n/config";
 import Nav from "@/components/layout/nav/Nav";
 import Footer from "@/components/layout/Footer";
 import SmoothScroll from "@/components/layout/SmoothScroll";
+import { getDictionary } from "@/i18n/dictionaries";
 
 const inter = Inter({
     variable: "--font-inter",
@@ -18,10 +19,13 @@ const robotoMono = Roboto_Mono({
     fallback: ["ui-monospace", "monospace"],
 });
 
-export default function Document({ lang, children }: { lang: Locale; children: ReactNode }) {
+export default async function Document({ lang, children }: { lang: Locale; children: ReactNode }) {
+    const { common } = await getDictionary(lang);
+
     return (
         <html lang={lang} className={`${inter.variable} ${robotoMono.variable} h-full scroll-pt-16 qhd:scroll-pt-20 antialiased`}>
             <body className="min-h-full flex flex-col overflow-x-clip">
+                <a href="#main" className="sr-only z-40 rounded-lg bg-accent px-4 py-3 font-mono text-sm font-medium text-bg focus:not-sr-only focus:fixed focus:top-3 focus:left-3 qhd:text-base">{common.skipLink}</a>
                 <Nav lang={lang} />
                 {children}
                 <Footer lang={lang} />

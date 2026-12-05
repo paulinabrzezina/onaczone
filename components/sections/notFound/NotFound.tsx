@@ -8,7 +8,7 @@ export default async function NotFound({ lang }: { lang: Locale }) {
     const { notFound } = await getDictionary(lang);
 
     return (
-        <main className="flex flex-1 items-center">
+        <main id="main" tabIndex={-1} className="flex flex-1 items-center focus:outline-none">
             <section aria-labelledby="not-found-heading" className="container flex flex-col items-center py-24 text-center tablet:py-32 qhd:py-40">
                 <div className="mb-8 tablet:mb-10 qhd:mb-12">
                     <Pixel404 />

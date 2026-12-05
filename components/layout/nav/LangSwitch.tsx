@@ -6,7 +6,7 @@ export default function LangSwitch({ lang }: { lang: Locale }) {
         <div className="flex items-center font-mono text-sm text-line-strong qhd:text-base">
             {locales.map((code, i) => (
                 <span key={code} className="flex items-center">
-                      {i > 0 && "/"}
+                      {i > 0 && <span aria-hidden="true">/</span>}
                     {code === lang ? (
                         <span aria-current="page"
                               className="inline-flex min-w-12 justify-center py-3 text-base font-medium text-main medium:min-w-0 medium:px-1.5 medium:py-2 medium:text-sm qhd:px-2 qhd:text-base">{code}</span>

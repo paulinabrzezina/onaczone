@@ -25,6 +25,7 @@ export default function SmoothScroll() {
             e.preventDefault();
             const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
             target.scrollIntoView({ behavior: reduceMotion ? "instant" : "smooth" });
+            if (target instanceof HTMLElement && target.tabIndex === -1) target.focus({ preventScroll: true });
         };
 
         document.addEventListener("click", onClick, { capture: true });
