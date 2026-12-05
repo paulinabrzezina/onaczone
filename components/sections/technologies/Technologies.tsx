@@ -15,7 +15,7 @@ export default async function Technologies({ lang }: { lang: Locale }) {
                 <Heading id="technologies-heading" eyebrow={technologies.eyebrow}>{technologies.title}</Heading>
                 <ul className="mb-8 grid gap-4 tablet:grid-cols-2 big:grid-cols-4 qhd:gap-6">
                     {mainTechnologies.map((tech) => (
-                        <TechnologyMain key={tech.name} name={tech.name} color={tech.color} description={text(tech.description, lang)} />
+                        <TechnologyMain key={tech.name} name={tech.name} color={tech.color} mark={tech.mark} description={text(tech.description, lang)} />
                     ))}
                 </ul>
                 <div className="grid gap-x-4 gap-y-8 tablet:grid-cols-2 big:grid-cols-4 qhd:gap-x-6">
