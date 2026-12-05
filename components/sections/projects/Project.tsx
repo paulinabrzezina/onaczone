@@ -21,7 +21,7 @@ export default function Project({ number, name, domain, description, technologie
                     {image ? (
                         <Image src={image.src} alt={image.alt} fill sizes="(min-width: 160rem) 520px, (min-width: 82.5rem) 400px, (min-width: 64rem) 30vw, (min-width: 48rem) 45vw, 95vw" className="object-cover object-top" />
                     ) : (
-                        <span className="grid h-full place-items-center font-mono text-xs text-dim">{placeholder}</span>
+                        <span className="grid h-full place-items-center font-mono text-xs text-muted">{placeholder}</span>
                     )}
                 </div>
             </BrowserWindow>
