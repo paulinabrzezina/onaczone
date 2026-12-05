@@ -1,0 +1,116 @@
+{
+  "common": {
+    "email": "paulina@g1net.pl",
+    "linkedin": "https://www.linkedin.com/in/paulina-brzezina-1a126396/"
+  },
+  "meta": {
+    "title": "Paulina Brzezina · Front-end Developer",
+    "description": "Front-end Developer from Gliwice, Poland. Building fast, accessible websites and web apps since 2012, now with React and Next.js. See my projects.",
+    "locale": "en_US",
+    "ogAlt": "Paulina Brzezina, Front-end Developer. Technologies: React, Next.js, TypeScript and WordPress. Website onaczone.pl",
+    "ogRole": "Front-end Developer"
+  },
+  "nav": {
+    "projects": "projects",
+    "about": "about-me",
+    "howIWork": "how-i-work",
+    "technologies": "technologies",
+    "contact": "contact"
+  },
+  "banner": {
+    "title": "Front-end that is fast, accessible and production-ready.",
+    "subtitle": "subtitle",
+    "buttonLeft": "see projects",
+    "buttonRight": "get cv",
+    "copyEmail": "copy e-mail",
+    "copiedLabel": "copied",
+    "pill": "opened for offers"
+  },
+  "numbers": {
+    "label": "In numbers",
+    "experience": {
+      "forms": {
+        "one": "{n} year",
+        "other": "{n} years"
+      },
+      "label": "of experience building websites"
+    },
+    "items": [
+      {
+        "value": "dozens",
+        "label": "of websites and apps built"
+      },
+      {
+        "value": "thousands",
+        "label": "of problems solved"
+      },
+      {
+        "value": "countless",
+        "label": "hours of talks with designers"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "commercial and personal",
+    "title": "Selected projects",
+    "open": "open",
+    "openAria": "Open website",
+    "screenshotAlt": "Screenshot of",
+    "placeholder": "[ screenshot ]"
+  },
+  "about": {
+    "eyebrow": "front-end since 2012",
+    "title": "About me",
+    "lead": "I like websites that are fast, accessible to everyone and easy to build on.",
+    "leadAccent": "Now I want to do it in React every day.",
+    "paragraphs": [
+      "For years I was responsible for the Future Processing company websites: gathering requirements, choosing the solution, writing the code and shipping changes.",
+      "I worked on the IT Insights platform built with Gatsby, and I write React components embedded in WordPress."
+    ]
+  },
+  "howIWork": {
+    "eyebrow": "team, details, learning",
+    "title": "How I work",
+    "items": [
+      {
+        "title": "Team player",
+        "text": "I share knowledge within the team. I do code reviews, onboard new people to projects and write documentation so everyone can quickly find their way around the code."
+      },
+      {
+        "title": "Attention to detail",
+        "text": "I implement Figma designs pixel-perfect and test them on different devices. I take care of performance and accessibility, because details decide how a website works."
+      },
+      {
+        "title": "Always learning",
+        "text": "I enjoy learning new tools: from Gatsby and Vue.js to Next.js and working with AI. I choose the technology to fit the project, not the other way round."
+      }
+    ]
+  },
+  "technologies": {
+    "eyebrow": "my stack",
+    "title": "Technologies"
+  },
+  "footer": {
+    "technologies": "Built with Next.js and TypeScript"
+  },
+  "contact": {
+    "eyebrow": "open to offers",
+    "title": "Looking for someone to join your front-end team?",
+    "titleAccent": "Let's talk.",
+    "text": "I am happy to tell you about my projects and how I can help your team.",
+    "emailButton": "send an e-mail",
+    "cvButton": "download cv",
+    "file": "contact.sh",
+    "json": "contact.json",
+    "locationKey": "location",
+    "location": "Gliwice · remote",
+    "statusKey": "status",
+    "status": "open to offers"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This address leads nowhere. The page may have moved or there is a typo in the link.",
+    "button": "back to home page",
+    "metaTitle": "404: page not found"
+  }
+}

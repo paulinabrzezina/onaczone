@@ -1,0 +1,11 @@
+@theme {
+    --breakpoint-*: initial;
+    --breakpoint-mobile: 25.75rem;
+    --breakpoint-tablet: 48rem;
+    --breakpoint-medium: 64rem;
+    --breakpoint-big: 80rem;
+    --breakpoint-large: 90rem;
+    --breakpoint-laptop: 93rem;
+    --breakpoint-fullhd: 120rem;
+    --breakpoint-qhd: 160rem;
+}

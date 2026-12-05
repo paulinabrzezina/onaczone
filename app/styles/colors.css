@@ -1,0 +1,21 @@
+@theme {
+    --color-bg: #22252D;
+    --color-panel: #1B1D24;
+    --color-panel-2: #2A2D36;
+    --color-placeholder: #1E2128;
+    --color-line: #343844;
+    --color-line-strong: #5A606E;
+    --color-dot: #444A57;
+    --color-main: #F4F5F7;
+    --color-muted: #A3A9B6;
+    --color-dim: #868C9B;
+    --color-heading-from: #FFFFFF;
+    --color-heading-to: #8C93A3;
+    --color-accent: #36F5A6;
+    --color-accent-hover: #7CFAC6;
+    --color-accent-glow: rgb(54 245 166 / 0.14);
+    --color-code-key: #9CC7FF;
+    --color-tech-react: #61DAFB;
+    --color-tech-js: #F7DF1E;
+    --color-tech-wp: #7B90FF;
+}

@@ -1,0 +1,49 @@
+import type { Text } from "@/i18n/text";
+
+export const mainTechnologies: { name: string; color: string; description: Text }[] = [
+    {
+        name: "React",
+        color: "var(--color-tech-react)",
+        description: {
+            pl: "IT Insights, Ad Tool, sklep Akademii GOPR, komponenty w WordPressie",
+            en: "IT Insights, Ad Tool, Akademia GOPR shop, components in WordPress",
+        },
+    },
+    {
+        name: "Next.js",
+        color: "var(--color-main)",
+        description: { pl: "to portfolio i nowe projekty", en: "this portfolio and new projects" },
+    },
+    {
+        name: "JS / TypeScript",
+        color: "var(--color-tech-js)",
+        description: {
+            pl: "architektura front-endu firmowych stron, serwis Kariera FP",
+            en: "front-end architecture of company websites, Kariera FP careers site",
+        },
+    },
+    {
+        name: "WordPress",
+        color: "var(--color-tech-wp)",
+        description: "future-processing.com, Kariera FP, SmartFlow, Zdrowa Kuchnia",
+    },
+];
+
+export const technologyGroups: { title: Text; items: Text[] }[] = [
+    {
+        title: "Front-end",
+        items: ["Redux Toolkit", "GraphQL", "Vue.js", "jQuery", "HTML5", "CSS3", "SCSS", "CSS Modules", "BEM"],
+    },
+    {
+        title: { pl: "Jakość", en: "Quality" },
+        items: ["Jest", "Playwright", "Core Web Vitals", "Lighthouse", { pl: "Dostępność (WCAG)", en: "Accessibility (WCAG)" }, "SEO"],
+    },
+    {
+        title: { pl: "Narzędzia i workflow", en: "Tools and workflow" },
+        items: ["Git", "GitLab CI/CD", "npm", "Webpack", "Jira", "Scrum", "Figma", "Photoshop", "HubSpot", "Claude Code"],
+    },
+    {
+        title: { pl: "Backend i API", en: "Backend and API" },
+        items: ["PHP 8", "Elementor", "ACF", "Polylang", "MySQL", "REST API", "Headless CMS", "OpenAI API", "DeepL API"],
+    },
+];

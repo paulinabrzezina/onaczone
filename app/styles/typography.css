@@ -1,0 +1,95 @@
+@theme inline {
+    --font-sans: var(--font-inter);
+    --font-mono: var(--font-roboto-mono);
+}
+
+@theme {
+    --text-h2: 2.5rem;
+    --text-h2--line-height: 1.4;
+}
+
+@utility h2 {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: var(--text-2xl);
+    line-height: var(--text-h2--line-height);
+
+    @variant tablet {
+        font-size: var(--text-3xl);
+    }
+
+    @variant big {
+        font-size: var(--text-4xl);
+    }
+
+    @variant fullhd {
+        font-size: var(--text-h2);
+    }
+
+    @variant qhd {
+        font-size: var(--text-5xl);
+    }
+}
+
+@utility h3 {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: var(--text-lg);
+    line-height: 1.25;
+
+    @variant tablet {
+        font-size: var(--text-xl);
+    }
+
+    @variant big {
+        font-size: var(--text-2xl);
+    }
+
+    @variant qhd {
+        font-size: var(--text-3xl);
+    }
+}
+
+@utility card-title {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: var(--text-lg);
+    line-height: 1.25;
+
+    @variant tablet {
+        font-size: var(--text-xl);
+    }
+
+    @variant qhd {
+        font-size: var(--text-2xl);
+    }
+}
+
+@utility eyebrow {
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    line-height: var(--text-sm--line-height);
+
+    &::before {
+        content: "// ";
+    }
+
+    @variant qhd {
+        font-size: var(--text-base);
+        line-height: var(--text-base--line-height);
+    }
+}
+
+@utility lead {
+    font-size: var(--text-lg);
+    line-height: 1.5;
+    font-weight: 500;
+
+    @variant tablet {
+        font-size: var(--text-xl);
+    }
+
+    @variant qhd {
+        font-size: var(--text-2xl);
+    }
+}

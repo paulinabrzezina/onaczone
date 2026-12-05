@@ -1,0 +1,9 @@
+.git
+.idea
+.next
+node_modules
+npm-debug.log*
+.env*
+Dockerfile
+.dockerignore
+.gitlab-ci.yml

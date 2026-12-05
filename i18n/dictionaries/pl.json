@@ -1,0 +1,118 @@
+{
+  "common": {
+    "email": "paulina@g1net.pl",
+    "linkedin": "https://www.linkedin.com/in/paulina-brzezina-1a126396/"
+  },
+  "meta": {
+    "title": "Paulina Brzezina · Front-end Developer",
+    "description": "Front-end Developer z Gliwic. Od 2012 roku buduję szybkie i dostępne strony oraz aplikacje internetowe, teraz w React i Next.js. Zobacz moje projekty.",
+    "locale": "pl_PL",
+    "ogAlt": "Paulina Brzezina, Front-end Developer. Technologie: React, Next.js, TypeScript i WordPress. Strona onaczone.pl",
+    "ogRole": "Front-end Developer"
+  },
+  "nav": {
+    "projects": "projekty",
+    "about": "o-mnie",
+    "howIWork": "jak-pracuję",
+    "technologies": "technologie",
+    "contact": "kontakt"
+  },
+  "banner": {
+    "title": "Front-end, który jest szybki, dostępny i gotowy na produkcję",
+    "subtitle": "Front-end Developer z Gliwic. Od 2012 roku buduję strony i aplikacje internetowe, teraz w React i Next.js",
+    "buttonLeft": "zobacz projekty",
+    "buttonRight": "pobierz cv",
+    "copyEmail": "kopiuj e-mail",
+    "copiedLabel": "skopiowano",
+    "pill": "otwarta na oferty"
+  },
+  "numbers": {
+    "label": "W liczbach",
+    "experience": {
+      "forms": {
+        "one": "{n} rok",
+        "few": "{n} lata",
+        "many": "{n} lat",
+        "other": "{n} lat"
+      },
+      "label": "doświadczenia w tworzeniu stron"
+    },
+    "items": [
+      {
+        "value": "dziesiątki",
+        "label": "zbudowanych stron i aplikacji"
+      },
+      {
+        "value": "tysiące",
+        "label": "rozwiązanych problemów"
+      },
+      {
+        "value": "niezliczone",
+        "label": "godziny rozmów z designerami"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "komercyjne i własne",
+    "title": "Wybrane projekty",
+    "open": "otwórz",
+    "openAria": "Otwórz stronę",
+    "screenshotAlt": "Zrzut ekranu",
+    "placeholder": "[ zrzut ekranu ]"
+  },
+  "about": {
+    "eyebrow": "front-end od 2012 roku",
+    "title": "O mnie",
+    "lead": "Lubię, gdy strona działa szybko, jest dostępna dla każdego i da się ją łatwo rozwijać.",
+    "leadAccent": "Teraz chcę robić to w Reakcie na co dzień.",
+    "paragraphs": [
+      "Przez lata odpowiadałam za firmowe strony Future Processing: zbierałam wymagania, wybierałam rozwiązanie, pisałam kod i wdrażałam zmiany.",
+      "Pracowałam przy platformie IT Insights w Gatsby i piszę komponenty React osadzane w WordPressie."
+    ]
+  },
+  "howIWork": {
+    "eyebrow": "zespół, detale, nauka",
+    "title": "Jak pracuję",
+    "items": [
+      {
+        "title": "Team player",
+        "text": "Dzielę się wiedzą w zespole. Robię code review, wdrażam nowe osoby do projektów i piszę dokumentację, żeby każdy szybko odnalazł się w kodzie."
+      },
+      {
+        "title": "Dbałość o szczegóły",
+        "text": "Projekty z Figmy wdrażam co do piksela i sprawdzam na różnych urządzeniach. Pilnuję wydajności i dostępności, bo to szczegóły decydują, jak strona działa."
+      },
+      {
+        "title": "Ciągła nauka",
+        "text": "Lubię uczyć się nowych narzędzi: od Gatsby i Vue.js po Next.js i pracę z AI. Dobieram technologię do projektu, a nie odwrotnie."
+      }
+    ]
+  },
+  "technologies": {
+    "eyebrow": "mój stack",
+    "title": "Technologie"
+  },
+  "footer": {
+    "technologies": "Zbudowane w Next.js i TypeScript"
+  },
+  "contact": {
+    "eyebrow": "otwarta na oferty",
+    "title": "Szukasz osoby do zespołu front-endowego?",
+    "titleAccent": "Porozmawiajmy.",
+    "text": "Chętnie opowiem o swoich projektach i o tym, jak mogę pomóc Twojemu zespołowi.",
+    "emailButton": "napisz e-mail",
+    "cvButton": "pobierz cv",
+    "file": "kontakt.sh",
+    "json": "kontakt.json",
+    "locationKey": "lokalizacja",
+    "location": "Gliwice · zdalnie",
+    "statusKey": "status",
+    "status": "otwarta na oferty"
+  },
+  "notFound": {
+    "title": "Nie ma takiej strony",
+    "text": "Ten adres prowadzi donikąd. Może strona została przeniesiona albo w linku jest literówka.",
+    "button": "wróć na stronę główną",
+    "metaTitle": "404: nie ma takiej strony"
+  }
+}
