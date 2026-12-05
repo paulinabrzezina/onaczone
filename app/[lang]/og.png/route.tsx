@@ -1,11 +1,12 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
-import { defaultLocale, hasLocale } from "@/i18n/config";
+import { defaultLocale, hasLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+export const dynamic = "force-static";
+
+const size = { width: 1200, height: 630 };
 
 const technologies = ["React", "Next.js", "TypeScript", "WordPress"];
 
@@ -23,13 +24,11 @@ const colors = {
 
 const font = (file: string) => readFile(join(process.cwd(), "assets/fonts", file));
 
-export async function generateImageMetadata({ params }: { params: Promise<{ lang: string }> }) {
-    const { lang } = await params;
-    const { meta } = await getDictionary(hasLocale(lang) ? lang : defaultLocale);
-    return [{ id: "og", alt: meta.ogAlt, size, contentType }];
+export function generateStaticParams() {
+    return locales.map((lang) => ({ lang }));
 }
 
-export default async function OpengraphImage({ params }: { params: Promise<{ lang: string }> }) {
+export async function GET(_request: Request, { params }: RouteContext<"/[lang]/og.png">) {
     const { lang } = await params;
     const { meta } = await getDictionary(hasLocale(lang) ? lang : defaultLocale);
 
