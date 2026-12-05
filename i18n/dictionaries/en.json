@@ -12,9 +12,9 @@
     "ogRole": "Front-end Developer"
   },
   "nav": {
-    "projects": "projects",
     "about": "about-me",
     "howIWork": "how-i-work",
+    "projects": "projects",
     "technologies": "technologies",
     "contact": "contact"
   },
