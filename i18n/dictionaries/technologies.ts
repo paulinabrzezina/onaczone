@@ -1,11 +1,11 @@
 import type { Text } from "@/i18n/text";
-import type { PixelMarkName } from "@/components/sections/technologies/pixelMarks";
+import type { IconName } from "@/components/ui/Icon";
 
-export const mainTechnologies: { name: string; color: string; mark: PixelMarkName; description: Text }[] = [
+export const mainTechnologies: { name: string; color: string; mark: IconName; description: Text }[] = [
     {
         name: "React",
         color: "var(--color-tech-react)",
-        mark: "react",
+        mark: "tech-react",
         description: {
             pl: "IT Insights, Ad Tool, sklep Akademii GOPR, komponenty w WordPressie",
             en: "IT Insights, Ad Tool, Akademia GOPR shop, components in WordPress",
@@ -14,13 +14,13 @@ export const mainTechnologies: { name: string; color: string; mark: PixelMarkNam
     {
         name: "Next.js",
         color: "var(--color-main)",
-        mark: "next",
+        mark: "tech-nextjs",
         description: { pl: "to portfolio i nowe projekty", en: "this portfolio and new projects" },
     },
     {
         name: "JS / TypeScript",
         color: "var(--color-tech-js)",
-        mark: "js",
+        mark: "tech-js",
         description: {
             pl: "architektura front-endu firmowych stron, serwis Kariera FP",
             en: "front-end architecture of company websites, Kariera FP careers site",
@@ -29,7 +29,7 @@ export const mainTechnologies: { name: string; color: string; mark: PixelMarkNam
     {
         name: "WordPress",
         color: "var(--color-tech-wp)",
-        mark: "wp",
+        mark: "tech-wordpress",
         description: "future-processing.com, Kariera FP, SmartFlow, Zdrowa Kuchnia",
     },
 ];

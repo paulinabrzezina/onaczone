@@ -1,14 +1,27 @@
-export type IconName = "arrow-right" | "download" | "mail" | "team" | "details" | "learning";
-type Props = { name: IconName; size?: keyof typeof sizes };
+export type IconName =
+    | "arrow-right"
+    | "download"
+    | "mail"
+    | "team"
+    | "details"
+    | "learning"
+    | "triangle"
+    | "404"
+    | "tech-react"
+    | "tech-nextjs"
+    | "tech-js"
+    | "tech-wordpress";
 
-const sizes = { 16: "size-4 qhd:size-5", 96: "h-18 w-24 qhd:h-24 qhd:w-32" };
+type Props = { name: IconName; className?: string; label?: string };
 
-export default function Icon({ name, size = 16 }: Props) {
+export default function Icon({ name, className = "size-4 qhd:size-5", label }: Props) {
+    const a11y = label ? { role: "img", "aria-label": label } : { "aria-hidden": true };
+
     return (
         <span
-            aria-hidden="true"
-            className={`${sizes[size]} inline-block shrink-0 bg-current mask-contain mask-center mask-no-repeat`}
-            style={{ maskImage: `url(/images/icons/${size}/${name}.svg)` }}
+            {...a11y}
+            className={`${className} inline-block shrink-0 bg-current mask-contain mask-center mask-no-repeat`}
+            style={{ maskImage: `url(/images/icons/${name}.svg)` }}
         />
     );
 }

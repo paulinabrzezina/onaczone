@@ -16,7 +16,7 @@ export default async function HowIWork({ lang }: { lang: Locale }) {
                     {howIWork.items.map((item, index) => (
                         <li key={item.title}>
                             <div className="mb-5 flex justify-center text-accent">
-                                <Icon name={icons[index]} size={96} />
+                                <Icon name={icons[index]} className="h-18 w-24 qhd:h-24 qhd:w-32" />
                             </div>
                             <h3 className="h3 mb-3">{item.title}</h3>
                             <p className="mx-auto max-w-85 text-muted">{item.text}</p>
