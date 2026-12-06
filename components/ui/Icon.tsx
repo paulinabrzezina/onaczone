@@ -8,7 +8,7 @@ export default function Icon({ name, size = 16 }: Props) {
         <span
             aria-hidden="true"
             className={`${sizes[size]} inline-block shrink-0 bg-current mask-contain mask-center mask-no-repeat`}
-            style={{ maskImage: `url(/icons/${size}/${name}.svg)` }}
+            style={{ maskImage: `url(/images/icons/${size}/${name}.svg)` }}
         />
     );
 }
