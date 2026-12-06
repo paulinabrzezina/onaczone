@@ -12,10 +12,10 @@ RewriteBase /
 
 RewriteCond %{ENV:REDIRECT_STATUS} ^$
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^en(?:/(.*))?$ /$1 [R=308,L]
+RewriteRule ^en(?:/(.*))?$ https://%{HTTP_HOST}/$1 [R=308,L]
 
 RewriteCond %{ENV:REDIRECT_STATUS} ^$
-RewriteRule ^(.+)/$ /$1 [R=308,L]
+RewriteRule ^(.+)/$ https://%{HTTP_HOST}/$1 [R=308,L]
 
 RewriteRule ^$ en.html [L]
 
