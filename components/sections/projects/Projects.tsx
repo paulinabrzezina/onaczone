@@ -24,6 +24,7 @@ export default async function Projects({ lang }: { lang: Locale }) {
                             image={project.image ? { src: project.image, alt: `${projects.screenshotAlt} ${project.name}` } : undefined}
                             link={project.href ? { href: project.href, label: projects.open, ariaLabel: `${projects.openAria} ${project.name}` } : undefined}
                             placeholder={projects.placeholder}
+                            eager={index === 0}
                         />
                     ))}
                 </div>

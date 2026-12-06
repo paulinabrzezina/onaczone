@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   output: "export",
   experimental: {
     globalNotFound: true,
+    inlineCss: true,
   },
   images: {
     loader: "custom",
