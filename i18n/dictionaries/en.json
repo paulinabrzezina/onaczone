@@ -112,7 +112,7 @@
     "title": "Technologies"
   },
   "footer": {
-    "technologies": "Built with Next.js and TypeScript"
+    "technologies": "Built with Next.js, TypeScript and Tailwind CSS"
   },
   "contact": {
     "eyebrow": "open to offers",
