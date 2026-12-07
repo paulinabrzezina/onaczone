@@ -89,6 +89,26 @@
       }
     ]
   },
+  "ai": {
+    "eyebrow": "asystent, nie autopilot",
+    "title": "Jak pracuję z AI",
+    "lead": "AI przyspiesza moją pracę, ale",
+    "leadAccent": "decyzje i odpowiedzialność za kod zostają po mojej stronie.",
+    "items": [
+      {
+        "title": "Na co dzień",
+        "text": "Z Claude Code szybciej poznaję nowy kod, piszę testy i powtarzalne fragmenty. Zostaje mi więcej czasu na architekturę i detale."
+      },
+      {
+        "title": "W projektach",
+        "text": "Podłączam OpenAI API i DeepL API tam, gdzie oszczędzają czas, np. przy tłumaczeniu treści."
+      },
+      {
+        "title": "Pod kontrolą",
+        "text": "Kod od AI czytam i testuję jak kod od innej osoby: code review, dostępność, wydajność. Nie wklejam do narzędzi danych klientów."
+      }
+    ]
+  },
   "technologies": {
     "eyebrow": "mój stack",
     "title": "Technologie"

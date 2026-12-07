@@ -87,6 +87,26 @@
       }
     ]
   },
+  "ai": {
+    "eyebrow": "assistant, not autopilot",
+    "title": "How I work with AI",
+    "lead": "AI speeds up my work, but",
+    "leadAccent": "decisions and responsibility for the code stay with me.",
+    "items": [
+      {
+        "title": "Day to day",
+        "text": "With Claude Code I get to know new code faster and write tests and repetitive parts. That leaves more time for architecture and details."
+      },
+      {
+        "title": "In projects",
+        "text": "I connect the OpenAI API and DeepL API where they save time, for example when translating content."
+      },
+      {
+        "title": "Under control",
+        "text": "I read and test code from AI like code from another person: code review, accessibility, performance. I never paste client data into AI tools."
+      }
+    ]
+  },
   "technologies": {
     "eyebrow": "my stack",
     "title": "Technologies"
