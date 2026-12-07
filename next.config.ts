@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 import imageSizes from "./image-sizes.json";
 
 const nextConfig: NextConfig = {
@@ -23,4 +24,8 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+const devRedirects: NextConfig["redirects"] = async () => [{ source: "/", destination: "/en", permanent: false }];
+
+export default function config(phase: string): NextConfig {
+  return phase === PHASE_DEVELOPMENT_SERVER ? { ...nextConfig, redirects: devRedirects } : nextConfig;
+}
