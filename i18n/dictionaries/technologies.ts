@@ -45,7 +45,7 @@ export const technologyGroups: { title: Text; items: Text[] }[] = [
     },
     {
         title: { pl: "Narzędzia i workflow", en: "Tools and workflow" },
-        items: ["Git", "GitLab CI/CD", "npm", "Webpack", "Jira", "Scrum", "Figma", "Photoshop", "HubSpot", "Claude Code"],
+        items: ["Git", "GitLab CI/CD", "Docker", "npm", "Webpack", "Jira", "Scrum", "Figma", "Photoshop", "HubSpot", "Claude Code"],
     },
     {
         title: { pl: "Backend i API", en: "Backend and API" },
