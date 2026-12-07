@@ -112,6 +112,7 @@
     "title": "Technologies"
   },
   "footer": {
+    "taxId": "Tax ID (NIP) 6312597979",
     "technologies": "Built with Next.js, TypeScript and Tailwind CSS"
   },
   "contact": {

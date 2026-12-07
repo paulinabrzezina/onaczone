@@ -114,6 +114,7 @@
     "title": "Technologie"
   },
   "footer": {
+    "taxId": "NIP 6312597979",
     "technologies": "Zbudowane w Next.js, TypeScript i Tailwind CSS"
   },
   "contact": {
