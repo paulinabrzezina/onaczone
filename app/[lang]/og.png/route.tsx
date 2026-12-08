@@ -8,7 +8,7 @@ export const dynamic = "force-static";
 
 const size = { width: 1200, height: 630 };
 
-const technologies = ["React", "Next.js", "TypeScript", "WordPress"];
+const technologies = ["WordPress", "React", "TypeScript", "HTML/CSS"];
 
 const colors = {
     bg: "#22252D",
