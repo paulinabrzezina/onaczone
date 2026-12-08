@@ -20,7 +20,7 @@
   },
   "banner": {
     "title": "Buduję strony, z których ludzie lubią korzystać",
-    "subtitle": "Od kilkunastu lat tworzę strony i aplikacje internetowe. Pracuję z WordPressem i Reactem, dbając o dokładne wdrożenia, jakość kodu i wygodę użytkowników",
+    "subtitle": "Od kilkunastu lat tworzę strony i aplikacje internetowe. Łączę doświadczenie w WordPressie z rozwojem nowoczesnych interfejsów w React",
     "buttonLeft": "zobacz projekty",
     "buttonRight": "pobierz cv",
     "copyEmail": "kopiuj e-mail",
@@ -68,11 +68,11 @@
     "paragraphs": [
       "Od lat rozwijam strony i aplikacje internetowe, głównie w oparciu o WordPress. Od kilku lat pracuję również z Reactem.",
       "Tworzę własne szablony i wtyczki WordPress i integruję zewnętrzne systemy przez REST API. Rozwijam komponenty React.",
-      "W pracy ważni są dla mnie również ludzie. Lubię wspólnie analizować potrzeby projektu, rozmawiać o możliwościach i dzielić się wiedzą. Dobre rozwiązania powstają dzięki współpracy."
+      "Na co dzień pracuję z Claude Code, który pomaga mi szybciej analizować kod i szukać błędów. W projektach wdrażam też funkcje oparte na AI, np. automatyczne tłumaczenia treści przez API OpenAI i DeepL."
     ]
   },
   "howIWork": {
-    "eyebrow": "zespół, detale, nauka",
+    "eyebrow": "na co dzień",
     "title": "Jak pracuję",
     "items": [
       {
@@ -80,7 +80,7 @@
         "text": "Lubię pracować w zespole i wspólnie szukać najlepszych rozwiązań. Współpracuję z grafikami, projektantami UX, specjalistami SEO i testerami. Chętnie dzielę się wiedzą i wspieram innych w codziennej pracy."
       },
       {
-        "title": "Dokładność",
+        "title": "Jakość",
         "text": "Zwracam uwagę na szczegóły. Dbam o zgodność wdrożenia z projektem, responsywność, dostępność i jakość kodu. Zależy mi, żeby gotowa strona działała tak dobrze, jak wygląda."
       },
       {

@@ -19,8 +19,8 @@
     "contact": "contact"
   },
   "banner": {
-    "title": "Front-end that is fast, accessible and production-ready",
-    "subtitle": "Front-end Developer from Gliwice, Poland. Building websites and web apps since 2012, now with React and Next.js",
+    "title": "I build websites people enjoy using",
+    "subtitle": "I have been building websites and web apps for over a decade. I combine my WordPress experience with building modern interfaces in React",
     "buttonLeft": "see projects",
     "buttonRight": "get cv",
     "copyEmail": "copy e-mail",
@@ -52,7 +52,7 @@
     ]
   },
   "projects": {
-    "eyebrow": "commercial and personal",
+    "eyebrow": "my work",
     "title": "Selected projects",
     "open": "open",
     "openAria": "Open website",
@@ -60,29 +60,30 @@
     "placeholder": "[ screenshot ]"
   },
   "about": {
-    "eyebrow": "front-end since 2012",
+    "eyebrow": "who I am",
     "title": "About me",
-    "lead": "I like websites that are fast, accessible to everyone and easy to build on. **Now I want to do it in React every day.**",
+    "lead": "I like building websites and apps that are polished and easy to use every day. I pay attention to detail, code quality and performance. I enjoy new challenges and keep developing my skills.",
     "paragraphs": [
-      "For years I was responsible for the Future Processing company websites: gathering requirements, choosing the solution, writing the code and shipping changes.",
-      "I worked on the IT Insights platform built with Gatsby, and I write React components embedded in WordPress."
+      "For years I have been developing websites and web apps, mainly based on WordPress. For the last few years I have also been working with React.",
+      "I create custom WordPress themes and plugins and integrate external systems via REST API. I build React components.",
+      "Day to day I work with Claude Code, which helps me analyse code and find bugs faster. In projects I also implement AI-based features, such as automatic content translation via the OpenAI and DeepL APIs."
     ]
   },
   "howIWork": {
-    "eyebrow": "team, details, learning",
+    "eyebrow": "every day",
     "title": "How I work",
     "items": [
       {
-        "title": "Team player",
-        "text": "I share knowledge within the team. I do code reviews, onboard new people to projects and write documentation so everyone can quickly find their way around the code."
+        "title": "Collaboration",
+        "text": "I like working in a team and looking for the best solutions together. I work with graphic designers, UX designers, SEO specialists and testers. I am happy to share knowledge and support others in their daily work."
       },
       {
-        "title": "Attention to detail",
-        "text": "I implement Figma designs pixel-perfect and test them on different devices. I take care of performance and accessibility, because details decide how a website works."
+        "title": "Quality",
+        "text": "I pay attention to detail. I make sure the implementation matches the design and that the site is responsive, accessible and built with quality code. I want the finished site to work as well as it looks."
       },
       {
-        "title": "Always learning",
-        "text": "I enjoy learning new tools: from Gatsby and Vue.js to Next.js and working with AI. I choose the technology to fit the project, not the other way round."
+        "title": "Good organisation",
+        "text": "I plan my work, keep tasks in order and stick to what was agreed. I am patient and thorough. I like to analyse problems calmly and look for solutions instead of taking shortcuts."
       }
     ]
   },

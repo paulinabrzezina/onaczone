@@ -14,7 +14,7 @@ export default async function Banner({lang}: { lang: Locale }) {
                     <span className="max-tablet:hidden">Paulina Brzezina · </span>{dict.banner.pill}
                 </Pill>
                 <h1 className="mx-auto mt-8 mb-5 max-w-225 qhd:mt-10 qhd:mb-6 qhd:max-w-300 bg-linear-to-b from-heading-from from-35% to-heading-to bg-clip-text font-mono text-3xl leading-[1.2] font-bold text-transparent tablet:text-5xl big:text-6xl qhd:text-7xl">{dict.banner.title}</h1>
-                <p className="mx-auto max-w-150 text-base text-muted tablet:text-lg qhd:max-w-200 qhd:text-xl">{dict.banner.subtitle}</p>
+                <p className="mx-auto max-w-150 text-base text-muted tablet:max-w-168 tablet:text-lg qhd:max-w-200 qhd:text-xl">{dict.banner.subtitle}</p>
                 <div className="mt-8 flex flex-wrap justify-center gap-3 qhd:mt-10 qhd:gap-4">
                     <Button href="#projects" iconEnd="arrow-right">{dict.banner.buttonLeft}</Button>
                     <Button href={`/cv/paulina-brzezina-cv-${lang}.pdf`} download  variant="secondary" iconEnd="download">{dict.banner.buttonRight}</Button>

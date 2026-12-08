@@ -15,13 +15,13 @@ export const projects: Project[] = [
         domain: "itinsights.future-processing.com",
         image: "/images/projects/it-insights.jpg",
         description: {
-            pl: "Platforma z webinarami, podcastami i artykułami dla liderów IT. Front-end w Gatsby pobierał treści z WordPressa przez GraphQL. Zbudowałam wiele podstron i formularze rejestracyjne.",
-            en: "A platform with webinars, podcasts and articles for IT leaders. The Gatsby front-end pulled content from WordPress via GraphQL. I built many of its pages and the registration forms.",
+            pl: "Platforma z webinarami, podcastami i artykułami dla liderów IT. Front-end w Gatsby pobierał treści z WordPressa przez GraphQL.",
+            en: "A platform with webinars, podcasts and articles for IT leaders. The Gatsby front-end pulled content from WordPress via GraphQL.",
         },
         technologies: ["React", "Gatsby", "GraphQL", "Headless WP"],
     },
     {
-        name: "future-processing.com",
+        name: "Future Processing",
         domain: "future-processing.com",
         href: "https://www.future-processing.com/",
         image: "/images/projects/future-processing.jpg",
@@ -45,6 +45,7 @@ export const projects: Project[] = [
     {
         name: "Ad Tool",
         domain: "ad-tool",
+        image: "/images/projects/ad-tool.jpg",
         description: {
             pl: "Wieloetapowa ankieta, która na podstawie odpowiedzi poleca usługi firmy. Współtworzyłam logikę punktacji i komponenty kolejnych kroków.",
             en: "A multi-step survey that recommends the company's services based on the answers. I co-created the scoring logic and the components for each step.",
@@ -57,8 +58,8 @@ export const projects: Project[] = [
         href: "https://play.google.com/store/apps/details?id=pl.furrydiary.app",
         image: "/images/projects/furry-diary.jpg",
         description: {
-            pl: "Moja własna aplikacja mobilna na Androida, dostępna w Google Play. [ dopisz jedno zdanie: do czego służy i co w niej zrobiłaś ]",
-            en: "My own Android app, available on Google Play. [ add one sentence: what it is for and what you built ]",
+            pl: "Moja aplikacja mobilna na Androida. Umożliwia prowadzenie dziennika zwierzaka i przechowywanie informacji związanych z jego codzienną opieką. Odpowiadam za projekt i implementację aplikacji.",
+            en: "My Android mobile app. It lets you keep a diary for your pet and store information about its everyday care. I am responsible for the app’s design and implementation.",
         },
         technologies: ["Flutter", "Firebase"],
     },
@@ -68,8 +69,8 @@ export const projects: Project[] = [
         href: "https://fplay.pl/",
         image: "/images/projects/fplay.jpg",
         description: {
-            pl: "[ krótki opis projektu: czym jest strona i co w niej zrobiłaś ]",
-            en: "[ short description: what the site is and what you built ]",
+            pl: "Aplikacja eventowa zbudowana w React i Gatsby. Odpowiadałam za implementację front-endu i przygotowanie interfejsu opartego na komponentach.",
+            en: "An event app built with React and Gatsby. I was responsible for implementing the front-end and building a component-based interface.",
         },
         technologies: ["React", "Gatsby"],
     },
@@ -79,8 +80,8 @@ export const projects: Project[] = [
         href: "https://akademia.gopr.pl/sklep",
         image: "/images/projects/akademia-gopr.jpg",
         description: {
-            pl: "Sklep internetowy z front-endem w Gatsby i React. WordPress z WooCommerce działał jako headless CMS.",
-            en: "An online shop with a Gatsby and React front-end. WordPress with WooCommerce served as a headless CMS.",
+            pl: "Sklep internetowy z front-endem w Gatsby i React. WordPress z WooCommerce działa jako headless CMS.",
+            en: "An online shop with a Gatsby and React front-end. WordPress with WooCommerce works as a headless CMS.",
         },
         technologies: ["React", "Gatsby", "WooCommerce"],
     },
@@ -90,8 +91,8 @@ export const projects: Project[] = [
         href: "https://smart-flow.eu/en/",
         image: "/images/projects/smartflow.jpg",
         description: {
-            pl: "[ krótki opis projektu: czym jest strona i co w niej zrobiłaś ]",
-            en: "[ short description: what the site is and what you built ]",
+            pl: "Serwis produktowy platformy SmartFlow, która wspiera przedsiębiorstwa wodociągowe w monitorowaniu sieci, wykrywaniu awarii i ograniczaniu strat wody.",
+            en: "The product website of the SmartFlow platform, which helps water utilities monitor their networks, detect failures and reduce water loss.",
         },
         technologies: ["WordPress", "ACF", "Polylang"],
     },
@@ -101,8 +102,8 @@ export const projects: Project[] = [
         href: "https://zdrowa-kuchnia.com",
         image: "/images/projects/zdrowa-kuchnia.jpg",
         description: {
-            pl: "Mój własny projekt: strona z przepisami. Zaprojektowałam i zbudowałam ją od początku do końca.",
-            en: "My own project: a recipe website. I designed and built it from start to finish.",
+            pl: "Strona z przepisami kulinarnymi. Odpowiadałam za projekt graficzny, architekturę i pełną implementację - od pierwszego szkicu po wdrożenie.",
+            en: "A recipe website. I was responsible for the graphic design, architecture and full implementation - from the first sketch to deployment.",
         },
         technologies: ["WordPress", { pl: "Wydajność", en: "Performance" }, "WCAG"],
     },
