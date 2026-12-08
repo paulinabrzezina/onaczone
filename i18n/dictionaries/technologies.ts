@@ -12,10 +12,13 @@ export const mainTechnologies: { name: string; color: string; mark: IconName; de
         },
     },
     {
-        name: "Next.js",
-        color: "var(--color-main)",
-        mark: "tech-nextjs",
-        description: { pl: "to portfolio i nowe projekty", en: "this portfolio and new projects" },
+        name: "HTML / CSS",
+        color: "var(--color-tech-html)",
+        mark: "tech-html",
+        description: {
+            pl: "semantyczny HTML, responsywne strony, SCSS, BEM i Tailwind CSS",
+            en: "semantic HTML, responsive websites, SCSS, BEM and Tailwind CSS",
+        },
     },
     {
         name: "JS / TypeScript",
@@ -37,7 +40,7 @@ export const mainTechnologies: { name: string; color: string; mark: IconName; de
 export const technologyGroups: { title: Text; items: Text[] }[] = [
     {
         title: "Front-end",
-        items: ["Redux Toolkit", "GraphQL", "Vue.js", "jQuery", "HTML5", "CSS3", "SCSS", "CSS Modules", "BEM"],
+        items: ["Next.js", "Redux Toolkit", "GraphQL", "Vue.js", "jQuery", "HTML5", "CSS3", "SCSS", "BEM", "Tailwind CSS", "CSS Modules"],
     },
     {
         title: { pl: "Jakość", en: "Quality" },

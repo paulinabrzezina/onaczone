@@ -62,8 +62,7 @@
   "about": {
     "eyebrow": "front-end since 2012",
     "title": "About me",
-    "lead": "I like websites that are fast, accessible to everyone and easy to build on.",
-    "leadAccent": "Now I want to do it in React every day.",
+    "lead": "I like websites that are fast, accessible to everyone and easy to build on. **Now I want to do it in React every day.**",
     "paragraphs": [
       "For years I was responsible for the Future Processing company websites: gathering requirements, choosing the solution, writing the code and shipping changes.",
       "I worked on the IT Insights platform built with Gatsby, and I write React components embedded in WordPress."
@@ -84,26 +83,6 @@
       {
         "title": "Always learning",
         "text": "I enjoy learning new tools: from Gatsby and Vue.js to Next.js and working with AI. I choose the technology to fit the project, not the other way round."
-      }
-    ]
-  },
-  "ai": {
-    "eyebrow": "assistant, not autopilot",
-    "title": "How I work with AI",
-    "lead": "AI speeds up my work, but",
-    "leadAccent": "decisions and responsibility for the code stay with me.",
-    "items": [
-      {
-        "title": "Day to day",
-        "text": "With Claude Code I get to know new code faster and write tests and repetitive parts. That leaves more time for architecture and details."
-      },
-      {
-        "title": "In projects",
-        "text": "I connect the OpenAI API and DeepL API where they save time, for example when translating content."
-      },
-      {
-        "title": "Under control",
-        "text": "I read and test code from AI like code from another person: code review, accessibility, performance. I never paste client data into AI tools."
       }
     ]
   },

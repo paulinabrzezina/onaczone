@@ -19,8 +19,8 @@
     "contact": "kontakt"
   },
   "banner": {
-    "title": "Front-end, który jest szybki, dostępny i gotowy na produkcję",
-    "subtitle": "Front-end Developer z Gliwic. Od 2012 roku buduję strony i aplikacje internetowe, teraz w React i Next.js",
+    "title": "Buduję strony, z których ludzie lubią korzystać",
+    "subtitle": "Od kilkunastu lat tworzę strony i aplikacje internetowe. Pracuję z WordPressem i Reactem, dbając o dokładne wdrożenia, jakość kodu i wygodę użytkowników",
     "buttonLeft": "zobacz projekty",
     "buttonRight": "pobierz cv",
     "copyEmail": "kopiuj e-mail",
@@ -54,7 +54,7 @@
     ]
   },
   "projects": {
-    "eyebrow": "komercyjne i własne",
+    "eyebrow": "moje realizacje",
     "title": "Wybrane projekty",
     "open": "otwórz",
     "openAria": "Otwórz stronę",
@@ -62,13 +62,13 @@
     "placeholder": "[ zrzut ekranu ]"
   },
   "about": {
-    "eyebrow": "front-end od 2012 roku",
+    "eyebrow": "kim jestem",
     "title": "O mnie",
-    "lead": "Lubię, gdy strona działa szybko, jest dostępna dla każdego i da się ją łatwo rozwijać.",
-    "leadAccent": "Teraz chcę robić to w Reakcie na co dzień.",
+    "lead": "Lubię tworzyć strony i aplikacje, które są dopracowane i wygodne w codziennym użytkowaniu. Zwracam uwagę na szczegóły, jakość kodu i wydajność. Chętnie podejmuję nowe wyzwania i rozwijam swoje umiejętności.",
     "paragraphs": [
-      "Przez lata odpowiadałam za firmowe strony Future Processing: zbierałam wymagania, wybierałam rozwiązanie, pisałam kod i wdrażałam zmiany.",
-      "Pracowałam przy platformie IT Insights w Gatsby i piszę komponenty React osadzane w WordPressie."
+      "Od lat rozwijam strony i aplikacje internetowe, głównie w oparciu o WordPress. Od kilku lat pracuję również z Reactem.",
+      "Tworzę własne szablony i wtyczki WordPress i integruję zewnętrzne systemy przez REST API. Rozwijam komponenty React.",
+      "W pracy ważni są dla mnie również ludzie. Lubię wspólnie analizować potrzeby projektu, rozmawiać o możliwościach i dzielić się wiedzą. Dobre rozwiązania powstają dzięki współpracy."
     ]
   },
   "howIWork": {
@@ -76,36 +76,16 @@
     "title": "Jak pracuję",
     "items": [
       {
-        "title": "Team player",
-        "text": "Dzielę się wiedzą w zespole. Robię code review, wdrażam nowe osoby do projektów i piszę dokumentację, żeby każdy szybko odnalazł się w kodzie."
+        "title": "Współpraca",
+        "text": "Lubię pracować w zespole i wspólnie szukać najlepszych rozwiązań. Współpracuję z grafikami, projektantami UX, specjalistami SEO i testerami. Chętnie dzielę się wiedzą i wspieram innych w codziennej pracy."
       },
       {
-        "title": "Dbałość o szczegóły",
-        "text": "Projekty z Figmy wdrażam co do piksela i sprawdzam na różnych urządzeniach. Pilnuję wydajności i dostępności, bo to szczegóły decydują, jak strona działa."
+        "title": "Dokładność",
+        "text": "Zwracam uwagę na szczegóły. Dbam o zgodność wdrożenia z projektem, responsywność, dostępność i jakość kodu. Zależy mi, żeby gotowa strona działała tak dobrze, jak wygląda."
       },
       {
-        "title": "Ciągła nauka",
-        "text": "Lubię uczyć się nowych narzędzi: od Gatsby i Vue.js po Next.js i pracę z AI. Dobieram technologię do projektu, a nie odwrotnie."
-      }
-    ]
-  },
-  "ai": {
-    "eyebrow": "asystent, nie autopilot",
-    "title": "Jak pracuję z AI",
-    "lead": "AI przyspiesza moją pracę, ale",
-    "leadAccent": "decyzje i odpowiedzialność za kod zostają po mojej stronie.",
-    "items": [
-      {
-        "title": "Na co dzień",
-        "text": "Z Claude Code szybciej poznaję nowy kod, piszę testy i powtarzalne fragmenty. Zostaje mi więcej czasu na architekturę i detale."
-      },
-      {
-        "title": "W projektach",
-        "text": "Podłączam OpenAI API i DeepL API tam, gdzie oszczędzają czas, np. przy tłumaczeniu treści."
-      },
-      {
-        "title": "Pod kontrolą",
-        "text": "Kod od AI czytam i testuję jak kod od innej osoby: code review, dostępność, wydajność. Nie wklejam do narzędzi danych klientów."
+        "title": "Dobra organizacja",
+        "text": "Planuję pracę, porządkuję zadania i pilnuję ustaleń. Jestem cierpliwa i dokładna. Lubię spokojnie analizować problemy i szukać rozwiązań, zamiast działać na skróty."
       }
     ]
   },

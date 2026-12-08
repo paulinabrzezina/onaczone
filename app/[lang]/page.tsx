@@ -5,7 +5,6 @@ import Numbers from "@/components/sections/numbers/Numbers";
 import Projects from "@/components/sections/projects/Projects";
 import About from "@/components/sections/About";
 import HowIWork from "@/components/sections/HowIWork/HowIWork";
-import WorkingWithAi from "@/components/sections/WorkingWithAi";
 import Technologies from "@/components/sections/technologies/Technologies";
 import Contact from "@/components/sections/Contact";
 
@@ -21,7 +20,6 @@ export default async function Home({params}: PageProps<"/[lang]">) {
             <Projects lang={lang}/>
             <About lang={lang}/>
             <HowIWork lang={lang}/>
-            <WorkingWithAi lang={lang}/>
             <Technologies lang={lang}/>
             <Contact lang={lang}/>
         </main>

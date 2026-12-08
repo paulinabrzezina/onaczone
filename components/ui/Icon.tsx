@@ -10,7 +10,8 @@ export type IconName =
     | "tech-react"
     | "tech-nextjs"
     | "tech-js"
-    | "tech-wordpress";
+    | "tech-wordpress"
+    | "tech-html";
 
 type Props = { name: IconName; className?: string; label?: string };
 
