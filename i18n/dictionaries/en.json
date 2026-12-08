@@ -19,7 +19,7 @@
     "contact": "contact"
   },
   "banner": {
-    "title": "I build websites people enjoy using",
+    "title": "I build intuitive, accessible websites",
     "subtitle": "I have been building websites and web apps for over a decade. I combine my WordPress experience with building modern interfaces in React",
     "buttonLeft": "see projects",
     "buttonRight": "get cv",
@@ -62,7 +62,7 @@
   "about": {
     "eyebrow": "who I am",
     "title": "About me",
-    "lead": "I like building websites and apps that are polished and easy to use every day. I pay attention to detail, code quality and performance. I enjoy new challenges and keep developing my skills.",
+    "lead": "I like building websites and apps that are polished and user-friendly. I pay attention to detail, code quality and performance. I enjoy new challenges and keep developing my skills.",
     "paragraphs": [
       "For years I have been developing websites and web apps, mainly based on WordPress. For the last few years I have also been working with React.",
       "I create custom WordPress themes and plugins and integrate external systems via REST API. I build React components.",
