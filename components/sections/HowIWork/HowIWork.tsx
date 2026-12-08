@@ -3,7 +3,7 @@ import { getDictionary } from "@/i18n/dictionaries";
 import Heading from "@/components/ui/Heading";
 import Icon, { type IconName } from "@/components/ui/Icon";
 
-const icons: IconName[] = ["team", "details", "learning"];
+const icons: IconName[] = ["collaboration", "quality", "organization"];
 
 export default async function HowIWork({ lang }: { lang: Locale }) {
     const { howIWork } = await getDictionary(lang);
