@@ -44,11 +44,11 @@ export const technologyGroups: { title: Text; items: Text[] }[] = [
     },
     {
         title: { pl: "Jakość", en: "Quality" },
-        items: ["Jest", "Playwright", "Code review", "SOLID", "Core Web Vitals", "Lighthouse", { pl: "Dostępność (WCAG)", en: "Accessibility (WCAG)" }, "SEO"],
+        items: ["Code review", "SOLID", "Jest", "Playwright", "Lighthouse", "Core Web Vitals", "SEO", { pl: "Dostępność (WCAG)", en: "Accessibility (WCAG)" }],
     },
     {
         title: { pl: "Narzędzia i workflow", en: "Tools and workflow" },
-        items: ["Git", "GitLab CI/CD", "Docker", "npm", "Composer", "Webpack", "ESLint", "Jira", "Scrum", "Figma", "Photoshop", "Illustrator", "HubSpot", "Claude Code"],
+        items: ["Git", "GitLab CI/CD", "Docker", "npm", "Composer", "Webpack", "ESLint", "Claude Code", "Jira", "Scrum", "HubSpot", "Figma", "Photoshop", "Illustrator"],
     },
     {
         title: { pl: "Backend i API", en: "Backend and API" },
