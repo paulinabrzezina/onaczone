@@ -40,15 +40,15 @@ export const mainTechnologies: { name: string; color: string; mark: IconName; de
 export const technologyGroups: { title: Text; items: Text[] }[] = [
     {
         title: "Front-end",
-        items: ["Next.js", "Redux Toolkit", "GraphQL", "Vue.js", "jQuery", "HTML5", "CSS3", "SCSS", "BEM", "Tailwind CSS", "CSS Modules"],
+        items: ["Next.js", "Redux Toolkit", "GraphQL", "Vue.js", "jQuery", "HTML5", "CSS3", "SCSS", "BEM", "Tailwind CSS", "CSS Modules", "RWD"],
     },
     {
         title: { pl: "Jakość", en: "Quality" },
-        items: ["Jest", "Playwright", "Core Web Vitals", "Lighthouse", { pl: "Dostępność (WCAG)", en: "Accessibility (WCAG)" }, "SEO"],
+        items: ["Jest", "Playwright", "Code review", "SOLID", "Core Web Vitals", "Lighthouse", { pl: "Dostępność (WCAG)", en: "Accessibility (WCAG)" }, "SEO"],
     },
     {
         title: { pl: "Narzędzia i workflow", en: "Tools and workflow" },
-        items: ["Git", "GitLab CI/CD", "Docker", "npm", "Composer", "Webpack", "ESLint", "Jira", "Scrum", "Figma", "Photoshop", "HubSpot", "Claude Code"],
+        items: ["Git", "GitLab CI/CD", "Docker", "npm", "Composer", "Webpack", "ESLint", "Jira", "Scrum", "Figma", "Photoshop", "Illustrator", "HubSpot", "Claude Code"],
     },
     {
         title: { pl: "Backend i API", en: "Backend and API" },

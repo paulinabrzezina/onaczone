@@ -29,7 +29,7 @@ export const projects: Project[] = [
             pl: "Główna strona firmy. Front-end na modułach JavaScript ładowanych na żądanie. Po moich optymalizacjach wynik Lighthouse na telefonach wzrósł z 35 do 80.",
             en: "The company's main website. The front-end runs on JavaScript modules loaded on demand. After my optimisations, the mobile Lighthouse score went up from 35 to 80.",
         },
-        technologies: ["JavaScript ES6+", "Webpack", "SCSS", "WordPress"],
+        technologies: ["WordPress", "PHP", "JavaScript ES6+", "Webpack", "SCSS", "Lighthouse"],
     },
     {
         name: "Kariera FP",
@@ -40,7 +40,7 @@ export const projects: Project[] = [
             pl: "Serwis z ofertami pracy. Oferty są automatycznie pobierane z systemu rekrutacyjnego Lever przez REST API, a kandydaci aplikują bezpośrednio na stronie.",
             en: "A careers site. Job offers are pulled automatically from the Lever recruitment system via REST API, and candidates apply directly on the site.",
         },
-        technologies: ["TypeScript", "REST API", "WordPress"],
+        technologies: ["WordPress", "PHP", "TypeScript", "REST API"],
     },
     {
         name: "Ad Tool",
@@ -50,7 +50,7 @@ export const projects: Project[] = [
             pl: "Wieloetapowa ankieta, która na podstawie odpowiedzi poleca usługi firmy. Współtworzyłam logikę punktacji i komponenty kolejnych kroków.",
             en: "A multi-step survey that recommends the company's services based on the answers. I co-created the scoring logic and the components for each step.",
         },
-        technologies: ["React", "Redux Toolkit", "Gatsby"],
+        technologies: ["React", "Redux Toolkit", "Gatsby", "REST API", "Headless WP"],
     },
     {
         name: "Furry Diary",
@@ -61,7 +61,7 @@ export const projects: Project[] = [
             pl: "Moja aplikacja mobilna na Androida. Umożliwia prowadzenie dziennika zwierzaka i przechowywanie informacji związanych z jego codzienną opieką. Odpowiadam za projekt i implementację aplikacji.",
             en: "My Android mobile app. It lets you keep a diary for your pet and store information about its everyday care. I am responsible for the app’s design and implementation.",
         },
-        technologies: ["Flutter", "Firebase"],
+        technologies: ["Flutter", "Firebase", "Cloud Functions", "Node.js"],
     },
     {
         name: "FPlay",
@@ -105,6 +105,6 @@ export const projects: Project[] = [
             pl: "Strona z przepisami kulinarnymi. Odpowiadałam za projekt graficzny, architekturę i pełną implementację - od pierwszego szkicu po wdrożenie.",
             en: "A recipe website. I was responsible for the graphic design, architecture and full implementation - from the first sketch to deployment.",
         },
-        technologies: ["WordPress", { pl: "Wydajność", en: "Performance" }, "WCAG"],
+        technologies: ["WordPress", "PHP", "JavaScript ES6+", "SCSS", { pl: "Wydajność", en: "Performance" }, "WCAG"],
     },
 ];
