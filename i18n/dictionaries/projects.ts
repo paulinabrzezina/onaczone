@@ -102,9 +102,9 @@ export const projects: Project[] = [
         href: "https://zdrowa-kuchnia.com",
         image: "/images/projects/zdrowa-kuchnia.jpg",
         description: {
-            pl: "Strona z przepisami kulinarnymi. Odpowiadałam za projekt graficzny, architekturę i pełną implementację - od pierwszego szkicu po wdrożenie.",
-            en: "A recipe website. I was responsible for the graphic design, architecture and full implementation - from the first sketch to deployment.",
+            pl: "Mój blog z przepisami, który zaprojektowałam i zbudowałam od podstaw. Rozwijam go na bieżąco i testuję na nim rozwiązania, zanim użyję ich w pracy.",
+            en: "My recipe blog, which I designed and built from the ground up. I keep developing it and test new solutions on it before using them at work.",
         },
-        technologies: ["WordPress", "PHP", "JavaScript ES6+", "SCSS", { pl: "Wydajność", en: "Performance" }, "WCAG"],
+        technologies: ["WordPress", "PHP", "JavaScript ES6+", "SCSS", "WCAG"],
     },
 ];
