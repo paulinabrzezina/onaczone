@@ -1,39 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# onaczone.pl
 
-## Getting Started
+Source code of my personal portfolio site – **[onaczone.pl](https://onaczone.pl)**.
 
-First, run the development server:
+## Stack
+
+- **Next.js 16** (App Router) with **React 19** and **TypeScript**
+- **Tailwind CSS 4**
+- Fully static export (`output: "export"`) – no server, plain files on hosting
+
+## Highlights
+
+- **Two languages (en/pl)** – routes under `app/[lang]`, dictionaries in `i18n/dictionaries`; English is the default at `/`, Polish at `/pl`. `sitemap.ts` lists both with language alternates.
+- **Own image pipeline** – a static export can't use Next.js image optimisation, so `scripts/optimize-images.mjs` generates WebP variants in every width from `image-sizes.json` after the build, and the custom loader (`lib/imageLoader.ts`) points `next/image` at them.
+- **Content as data** – projects and technologies are typed lists (`projects.ts`, `technologies.ts`), not hardcoded markup.
+- **SEO** – Open Graph image, `robots.ts`, `sitemap.ts`, a global 404 page.
+
+## Running locally
+
+Requires Node.js 24 (see `.nvmrc`).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # static site in out/, with WebP images
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deployment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+GitLab CI (`.gitlab-ci.yml`): lint + type check → build → `rsync` of `out/` to the server over SSH. The host, path and SSH key are CI variables, not part of the repository. The deploy job runs only on the default branch.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The downloadable CV served on the live site is not included in this repository.
 
 ## License
 
