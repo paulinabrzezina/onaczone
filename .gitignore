@@ -42,3 +42,6 @@ next-env.d.ts
 
 # ide
 .idea/
+
+# CV is served on the live site but kept out of the public repo
+/public/cv/
